@@ -131,39 +131,9 @@ body {
     font-size: 13px;
 }
 
-.video-container {
-    position: relative;
-    width: min(650px, 95%);
-    margin: auto;
-    padding: 9px;
-    border-radius: 25px;
-    border: 1px solid rgba(255, 210, 230, .8);
-    background: rgba(255, 220, 235, .13);
-    backdrop-filter: blur(12px);
-    box-shadow:
-        0 0 20px #ff9dc4,
-        0 0 55px rgba(255, 70, 145, .45),
-        inset 0 0 20px rgba(255,255,255,.15);
-    transform: perspective(1000px) rotateX(2deg);
-}
 
-.video-container video {
-    width: 100%;
-    display: block;
-    max-height: 430px;
-    object-fit: contain;
-    border-radius: 17px;
-    background: #15000d;
-}
 
-.video-glow {
-    position: absolute;
-    inset: -5px;
-    border-radius: 30px;
-    border: 1px solid #ffb7d2;
-    filter: blur(8px);
-    pointer-events: none;
-}
+
 
 .watch-text {
     color: #ffd6e5;
